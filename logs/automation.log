@@ -1,0 +1,537 @@
+2026-02-11 10:45:22 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 10:45:22 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 10:45:22 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 10:45:22 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 10:45:22 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 10:45:22 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 10:45:43 ERROR BaseClass:85 - ❌ Failed to initialize Appium driver
+org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: Could not find a connected Android device in 20000ms 
+Host info: host: 'SREE-ANVI', ip: '192.168.1.171'
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}]}]
+Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:209)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:195)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+	at testBase.BaseClass.configureAppium(BaseClass.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-11 10:45:43 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 10:45:43 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 10:45:43 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 10:45:43 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 10:45:43 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 10:45:43 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 10:46:03 ERROR BaseClass:85 - ❌ Failed to initialize Appium driver
+org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: Could not find a connected Android device in 20000ms 
+Host info: host: 'SREE-ANVI', ip: '192.168.1.171'
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}]}]
+Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:209)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:195)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+	at testBase.BaseClass.configureAppium(BaseClass.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-11 10:46:03 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 10:46:03 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 10:46:03 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 10:46:03 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 10:46:03 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 10:46:03 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 10:46:23 ERROR BaseClass:85 - ❌ Failed to initialize Appium driver
+org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: Could not find a connected Android device in 20000ms 
+Host info: host: 'SREE-ANVI', ip: '192.168.1.171'
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}]}]
+Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:209)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:195)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+	at testBase.BaseClass.configureAppium(BaseClass.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-11 10:46:23 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 10:46:23 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 10:46:23 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 10:46:23 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 10:46:23 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 10:46:23 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 10:46:43 ERROR BaseClass:85 - ❌ Failed to initialize Appium driver
+org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: Could not find a connected Android device in 20000ms 
+Host info: host: 'SREE-ANVI', ip: '192.168.1.171'
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}]}]
+Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:209)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:195)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+	at testBase.BaseClass.configureAppium(BaseClass.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-11 10:46:43 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 10:46:43 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 10:46:43 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 10:46:43 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 10:46:43 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 10:46:43 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 10:47:03 ERROR BaseClass:85 - ❌ Failed to initialize Appium driver
+org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: Could not find a connected Android device in 20000ms 
+Host info: host: 'SREE-ANVI', ip: '192.168.1.171'
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}]}]
+Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:209)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:195)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+	at testBase.BaseClass.configureAppium(BaseClass.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-11 10:47:03 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 10:47:03 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 10:47:03 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 10:47:03 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 10:47:03 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 10:47:03 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 10:47:23 ERROR BaseClass:85 - ❌ Failed to initialize Appium driver
+org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: Could not find a connected Android device in 20000ms 
+Host info: host: 'SREE-ANVI', ip: '192.168.1.171'
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}]}]
+Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:209)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:195)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+	at testBase.BaseClass.configureAppium(BaseClass.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-11 10:47:23 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 10:47:23 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 10:47:23 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 10:47:23 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 10:47:23 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 10:47:23 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 10:47:43 ERROR BaseClass:85 - ❌ Failed to initialize Appium driver
+org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: Could not find a connected Android device in 20000ms 
+Host info: host: 'SREE-ANVI', ip: '192.168.1.171'
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}]}]
+Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:deviceName: emulator-5554, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:209)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:195)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+	at testBase.BaseClass.configureAppium(BaseClass.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-11 14:10:38 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 14:10:38 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 14:10:38 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 14:10:38 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 14:10:38 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 14:10:38 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 14:11:14 INFO  BaseClass:82 - AndroidDriver session started successfully
+2026-02-11 14:11:15 INFO  TC03_ValidateToastMessage:23 - ===== Starting TC03_ValidateToastMessage =====
+2026-02-11 14:11:15 DEBUG TC03_ValidateToastMessage:26 - Initializing HomePage
+2026-02-11 14:11:17 DEBUG TC03_ValidateToastMessage:29 - Selecting gender: female
+2026-02-11 14:11:24 ERROR TC03_ValidateToastMessage:53 - ❌ Unexpected exception in TC03_ValidateToastMessage
+org.openqa.selenium.StaleElementReferenceException: The element 'By.id: com.androidsample.generalstore:id/radioFemale' does not exist in DOM anymore
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [7d2f7c0b-ae86-46ff-b4f4-0d626449bb78, clickElement {id=00000000-0000-000b-ffff-ffff00000020}]
+Capabilities {appium:app: F://AppiumV3//resources//Ge..., appium:appActivity: com.androidsample.generalst..., appium:appPackage: com.androidsample.generalstore, appium:automationName: UIAutomator2, appium:chromedriverExecutable: F:\AppiumV3/src/test/resour..., appium:databaseEnabled: false, appium:desired: {app: F://AppiumV3//resources//Ge..., automationName: UIAutomator2, chromedriverExecutable: F:\AppiumV3/src/test/resour..., deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2424, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 137, appium:takesScreenshot: true, appium:viewportRect: {height: 2287, left: 0, top: 137, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Element: [[AndroidDriver:  on ANDROID (7d2f7c0b-ae86-46ff-b4f4-0d626449bb78)] -> id: com.androidsample.generalstore:id/radioFemale]
+Session ID: 7d2f7c0b-ae86-46ff-b4f4-0d626449bb78
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.appium.java_client.pagefactory.ElementInterceptor.getObject(ElementInterceptor.java:42)
+	at io.appium.java_client.pagefactory.interceptors.InterceptorOfASingleElement.call(InterceptorOfASingleElement.java:78)
+	at io.appium.java_client.proxy.Interceptor.intercept(Interceptor.java:78)
+	at org.openqa.selenium.remote.RemoteWebElement$ByteBuddy$1AvHVt0s.click(Unknown Source)
+	at pageObjects.HomePage.selectGender(HomePage.java:70)
+	at testCases.TC03_ValidateToastMessage.ValidateToastMessageTest(TC03_ValidateToastMessage.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-11 14:11:24 WARN  RetryAnalyzer:19 - Retrying test 'ValidateToastMessageTest' (1 of 2)
+2026-02-11 14:11:24 INFO  TC03_ValidateToastMessage:23 - ===== Starting TC03_ValidateToastMessage =====
+2026-02-11 14:11:24 DEBUG TC03_ValidateToastMessage:26 - Initializing HomePage
+2026-02-11 14:11:24 DEBUG TC03_ValidateToastMessage:29 - Selecting gender: female
+2026-02-11 14:11:28 DEBUG TC03_ValidateToastMessage:32 - Clicking on Let's Shop without entering name
+2026-02-11 14:11:30 DEBUG TC03_ValidateToastMessage:35 - Fetching toast message
+2026-02-11 14:11:33 INFO  TC03_ValidateToastMessage:37 - Toast message displayed: Please enter your name
+2026-02-11 14:11:33 DEBUG TC03_ValidateToastMessage:39 - Asserting toast message
+2026-02-11 14:11:33 INFO  TC03_ValidateToastMessage:46 - ✅ TC03_ValidateToastMessage PASSED
+2026-02-11 14:11:33 INFO  BaseClass:94 - ===== Tearing down Appium session =====
+2026-02-11 14:11:33 DEBUG BaseClass:98 - Quitting AndroidDriver session
+2026-02-11 14:11:36 INFO  BaseClass:101 - AndroidDriver session quit successfully
+2026-02-11 14:11:36 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 14:11:36 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 14:11:36 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 14:11:36 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 14:11:36 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 14:11:36 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 14:11:48 INFO  BaseClass:82 - AndroidDriver session started successfully
+2026-02-11 14:11:48 INFO  TC07_CompletePurchase:30 - ===== Starting TC07_CompletePurchase =====
+2026-02-11 14:11:48 DEBUG TC07_CompletePurchase:33 - Initializing HomePage
+2026-02-11 14:11:48 DEBUG TC07_CompletePurchase:36 - Entering user name
+2026-02-11 14:11:53 DEBUG TC07_CompletePurchase:39 - Selecting gender: female
+2026-02-11 14:11:53 DEBUG TC07_CompletePurchase:42 - Clicking on Let's Shop
+2026-02-11 14:11:54 DEBUG TC07_CompletePurchase:45 - Initializing ProductPage
+2026-02-11 14:11:55 DEBUG TC07_CompletePurchase:48 - Fetching product page title
+2026-02-11 14:11:58 INFO  TC07_CompletePurchase:50 - Product page title: Products
+2026-02-11 14:11:58 DEBUG TC07_CompletePurchase:52 - Asserting product page title
+2026-02-11 14:11:58 DEBUG TC07_CompletePurchase:59 - Scrolling to product: Jordan 6 Rings
+2026-02-11 14:12:15 DEBUG TC07_CompletePurchase:62 - Adding product to cart
+2026-02-11 14:12:22 DEBUG TC07_CompletePurchase:65 - Clicking cart button
+2026-02-11 14:12:22 DEBUG TC07_CompletePurchase:68 - Initializing ViewCartPage
+2026-02-11 14:12:22 DEBUG TC07_CompletePurchase:71 - Fetching cart page title
+2026-02-11 14:12:24 DEBUG TC07_CompletePurchase:74 - Fetching product name from cart
+2026-02-11 14:12:24 INFO  TC07_CompletePurchase:76 - Product in cart: Jordan 6 Rings
+2026-02-11 14:12:24 DEBUG TC07_CompletePurchase:78 - Asserting product name in cart
+2026-02-11 14:12:24 DEBUG TC07_CompletePurchase:85 - Selecting email checkbox
+2026-02-11 14:12:24 DEBUG TC07_CompletePurchase:88 - Completing purchase
+2026-02-11 14:12:28 DEBUG TC07_CompletePurchase:91 - Fetching available contexts
+2026-02-11 14:12:31 INFO  TC07_CompletePurchase:93 - Available contexts: [NATIVE_APP]
+2026-02-11 14:12:31 DEBUG TC07_CompletePurchase:95 - Switching to WebView context
+2026-02-11 14:12:43 DEBUG TC07_CompletePurchase:98 - Initializing WebView page
+2026-02-11 14:12:43 DEBUG TC07_CompletePurchase:101 - Performing search in WebView
+2026-02-11 14:12:56 DEBUG TC07_CompletePurchase:104 - Navigating back from WebView
+2026-02-11 14:12:59 DEBUG TC07_CompletePurchase:107 - Switching back to Native App context
+2026-02-11 14:13:02 DEBUG TC07_CompletePurchase:110 - Verifying app launch page title
+2026-02-11 14:13:02 INFO  TC07_CompletePurchase:112 - Launch page title after purchase: General Store
+2026-02-11 14:13:02 DEBUG TC07_CompletePurchase:114 - Asserting launch page title
+2026-02-11 14:13:02 INFO  TC07_CompletePurchase:121 - ✅ TC07_CompletePurchase PASSED
+2026-02-11 14:13:02 INFO  BaseClass:94 - ===== Tearing down Appium session =====
+2026-02-11 14:13:02 DEBUG BaseClass:98 - Quitting AndroidDriver session
+2026-02-11 14:13:04 INFO  BaseClass:101 - AndroidDriver session quit successfully
+2026-02-11 14:13:04 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 14:13:04 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 14:13:04 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 14:13:04 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 14:13:04 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 14:13:04 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 14:13:16 INFO  BaseClass:82 - AndroidDriver session started successfully
+2026-02-11 14:13:16 INFO  TC05_AddToCart:25 - ===== Starting TC05_AddToCart =====
+2026-02-11 14:13:16 DEBUG TC05_AddToCart:28 - Initializing HomePage
+2026-02-11 14:13:16 DEBUG TC05_AddToCart:31 - Entering user name
+2026-02-11 14:13:20 DEBUG TC05_AddToCart:34 - Selecting gender: female
+2026-02-11 14:13:21 DEBUG TC05_AddToCart:37 - Clicking on Let's Shop
+2026-02-11 14:13:22 DEBUG TC05_AddToCart:40 - Initializing ProductPage
+2026-02-11 14:13:22 DEBUG TC05_AddToCart:43 - Fetching product page title
+2026-02-11 14:13:24 INFO  TC05_AddToCart:45 - Product page title: Products
+2026-02-11 14:13:24 DEBUG TC05_AddToCart:47 - Asserting product page title
+2026-02-11 14:13:24 DEBUG TC05_AddToCart:54 - Scrolling to product: Jordan 6 Rings
+2026-02-11 14:13:39 DEBUG TC05_AddToCart:57 - Adding product to cart
+2026-02-11 14:13:46 DEBUG TC05_AddToCart:60 - Clicking cart button
+2026-02-11 14:13:46 DEBUG TC05_AddToCart:63 - Initializing ViewCartPage
+2026-02-11 14:13:46 DEBUG TC05_AddToCart:66 - Fetching product name from cart
+2026-02-11 14:13:48 INFO  TC05_AddToCart:68 - Product name in cart: Jordan 6 Rings
+2026-02-11 14:13:48 DEBUG TC05_AddToCart:70 - Asserting cart product name
+2026-02-11 14:13:48 INFO  TC05_AddToCart:77 - ✅ TC05_AddToCart PASSED
+2026-02-11 14:13:48 INFO  BaseClass:94 - ===== Tearing down Appium session =====
+2026-02-11 14:13:48 DEBUG BaseClass:98 - Quitting AndroidDriver session
+2026-02-11 14:13:50 INFO  BaseClass:101 - AndroidDriver session quit successfully
+2026-02-11 14:13:50 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 14:13:50 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 14:13:50 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 14:13:50 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 14:13:50 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 14:13:50 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 14:13:59 INFO  BaseClass:82 - AndroidDriver session started successfully
+2026-02-11 14:13:59 INFO  TC01_LaunchApp:23 - ===== Starting TC01_LaunchApp =====
+2026-02-11 14:13:59 DEBUG TC01_LaunchApp:26 - Initializing HomePage object
+2026-02-11 14:13:59 DEBUG TC01_LaunchApp:29 - Fetching launch page title
+2026-02-11 14:14:03 INFO  TC01_LaunchApp:31 - Launch page title displayed: General Store
+2026-02-11 14:14:03 DEBUG TC01_LaunchApp:33 - Asserting launch page title
+2026-02-11 14:14:03 INFO  TC01_LaunchApp:40 - ✅ LaunchAppTest PASSED
+2026-02-11 14:14:03 INFO  BaseClass:94 - ===== Tearing down Appium session =====
+2026-02-11 14:14:03 DEBUG BaseClass:98 - Quitting AndroidDriver session
+2026-02-11 14:14:04 INFO  BaseClass:101 - AndroidDriver session quit successfully
+2026-02-11 14:14:04 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 14:14:04 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 14:14:04 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 14:14:04 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 14:14:04 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 14:14:04 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 14:14:15 INFO  BaseClass:82 - AndroidDriver session started successfully
+2026-02-11 14:14:15 INFO  TC06_TermsAndConditions:25 - ===== Starting TC06_TermsAndConditions =====
+2026-02-11 14:14:15 DEBUG TC06_TermsAndConditions:28 - Initializing HomePage
+2026-02-11 14:14:15 DEBUG TC06_TermsAndConditions:31 - Entering user name
+2026-02-11 14:14:20 DEBUG TC06_TermsAndConditions:34 - Selecting gender: female
+2026-02-11 14:14:20 DEBUG TC06_TermsAndConditions:37 - Clicking on Let's Shop
+2026-02-11 14:14:21 DEBUG TC06_TermsAndConditions:40 - Initializing ProductPage
+2026-02-11 14:14:21 DEBUG TC06_TermsAndConditions:43 - Fetching product page title
+2026-02-11 14:14:24 INFO  TC06_TermsAndConditions:45 - Product page title: Products
+2026-02-11 14:14:24 DEBUG TC06_TermsAndConditions:47 - Asserting product page title
+2026-02-11 14:14:24 DEBUG TC06_TermsAndConditions:54 - Scrolling to product: Jordan 6 Rings
+2026-02-11 14:14:39 DEBUG TC06_TermsAndConditions:57 - Adding product to cart
+2026-02-11 14:14:46 DEBUG TC06_TermsAndConditions:60 - Clicking cart button
+2026-02-11 14:14:46 DEBUG TC06_TermsAndConditions:63 - Initializing ViewCartPage
+2026-02-11 14:14:46 DEBUG TC06_TermsAndConditions:66 - Fetching cart page title
+2026-02-11 14:14:48 DEBUG TC06_TermsAndConditions:69 - Fetching product name from cart
+2026-02-11 14:14:48 INFO  TC06_TermsAndConditions:71 - Product in cart: Jordan 6 Rings
+2026-02-11 14:14:48 DEBUG TC06_TermsAndConditions:73 - Asserting product name in cart
+2026-02-11 14:14:48 DEBUG TC06_TermsAndConditions:80 - Selecting email checkbox
+2026-02-11 14:14:48 DEBUG TC06_TermsAndConditions:83 - Scrolling to Terms and Conditions text
+2026-02-11 14:14:49 DEBUG TC06_TermsAndConditions:86 - Performing long press on Terms and Conditions
+2026-02-11 14:14:54 DEBUG TC06_TermsAndConditions:89 - Closing Terms and Conditions dialog
+2026-02-11 14:14:54 DEBUG TC06_TermsAndConditions:92 - Completing purchase
+2026-02-11 14:14:58 INFO  TC06_TermsAndConditions:95 - ✅ TC06_TermsAndConditions PASSED
+2026-02-11 14:14:58 INFO  BaseClass:94 - ===== Tearing down Appium session =====
+2026-02-11 14:14:58 DEBUG BaseClass:98 - Quitting AndroidDriver session
+2026-02-11 14:15:01 INFO  BaseClass:101 - AndroidDriver session quit successfully
+2026-02-11 14:15:01 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 14:15:01 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 14:15:01 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 14:15:01 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 14:15:01 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 14:15:01 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 14:15:12 INFO  BaseClass:82 - AndroidDriver session started successfully
+2026-02-11 14:15:12 INFO  TC04_LetsShop:24 - ===== Starting TC04_LetsShop =====
+2026-02-11 14:15:12 DEBUG TC04_LetsShop:27 - Initializing HomePage
+2026-02-11 14:15:12 DEBUG TC04_LetsShop:30 - Entering user name
+2026-02-11 14:15:17 DEBUG TC04_LetsShop:33 - Selecting gender: female
+2026-02-11 14:15:17 DEBUG TC04_LetsShop:36 - Clicking on Let's Shop button
+2026-02-11 14:15:18 DEBUG TC04_LetsShop:39 - Initializing ProductPage
+2026-02-11 14:15:19 DEBUG TC04_LetsShop:42 - Fetching product page title
+2026-02-11 14:15:21 INFO  TC04_LetsShop:44 - Product page title displayed: Products
+2026-02-11 14:15:21 DEBUG TC04_LetsShop:46 - Asserting product page title
+2026-02-11 14:15:21 INFO  TC04_LetsShop:53 - ✅ TC04_LetsShop PASSED
+2026-02-11 14:15:21 INFO  BaseClass:94 - ===== Tearing down Appium session =====
+2026-02-11 14:15:21 DEBUG BaseClass:98 - Quitting AndroidDriver session
+2026-02-11 14:15:23 INFO  BaseClass:101 - AndroidDriver session quit successfully
+2026-02-11 14:15:23 INFO  BaseClass:47 - ===== Starting Appium Configuration =====
+2026-02-11 14:15:23 DEBUG BaseClass:48 - Device Name: emulator-5554
+2026-02-11 14:15:23 DEBUG BaseClass:49 - System Port: 8200
+2026-02-11 14:15:23 DEBUG BaseClass:67 - App Path: F://AppiumV3//resources//General-Store.apk
+2026-02-11 14:15:23 DEBUG BaseClass:68 - Chromedriver Path configured
+2026-02-11 14:15:23 INFO  BaseClass:70 - Creating AndroidDriver session...
+2026-02-11 14:15:34 INFO  BaseClass:82 - AndroidDriver session started successfully
+2026-02-11 14:15:34 INFO  TC02_ShopSelectingUnitedStates:24 - ===== Starting TC02_ShopSelectingUnitedStates =====
+2026-02-11 14:15:34 DEBUG TC02_ShopSelectingUnitedStates:27 - Initializing BasePage
+2026-02-11 14:15:34 DEBUG TC02_ShopSelectingUnitedStates:30 - Scrolling and selecting country: Egypt
+2026-02-11 14:16:12 DEBUG TC02_ShopSelectingUnitedStates:33 - Initializing HomePage
+2026-02-11 14:16:12 DEBUG TC02_ShopSelectingUnitedStates:36 - Entering user name
+2026-02-11 14:16:13 DEBUG TC02_ShopSelectingUnitedStates:39 - Selecting gender: female
+2026-02-11 14:16:14 DEBUG TC02_ShopSelectingUnitedStates:42 - Clicking on Let's Shop button
+2026-02-11 14:16:15 INFO  TC02_ShopSelectingUnitedStates:45 - ✅ TC02_ShopSelectingUnitedStates PASSED
+2026-02-11 14:16:15 INFO  BaseClass:94 - ===== Tearing down Appium session =====
+2026-02-11 14:16:15 DEBUG BaseClass:98 - Quitting AndroidDriver session
+2026-02-11 14:16:18 INFO  BaseClass:101 - AndroidDriver session quit successfully

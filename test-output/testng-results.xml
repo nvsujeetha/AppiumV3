@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-10T16:30:10 EST" name="Suite" finished-at="2026-02-10T16:35:35 EST" duration-ms="325038">
+    <groups>
+      <group name="regression">
+        <method signature="TC01_LaunchApp.LaunchAppTest()[pri:0, instance:testCases.TC01_LaunchApp@8dbfffb]" name="LaunchAppTest" class="testCases.TC01_LaunchApp"/>
+        <method signature="TC02_ShopSelectingUnitedStates.ShopSelectingUnitedStatesTest()[pri:0, instance:testCases.TC02_ShopSelectingUnitedStates@a22cb6a]" name="ShopSelectingUnitedStatesTest" class="testCases.TC02_ShopSelectingUnitedStates"/>
+        <method signature="TC03_ValidateToastMessage.ValidateToastMessageTest()[pri:0, instance:testCases.TC03_ValidateToastMessage@77258e59]" name="ValidateToastMessageTest" class="testCases.TC03_ValidateToastMessage"/>
+        <method signature="TC04_LetsShop.LetsShopTest()[pri:0, instance:testCases.TC04_LetsShop@6aa3a905]" name="LetsShopTest" class="testCases.TC04_LetsShop"/>
+        <method signature="TC05_AddToCart.AddToCartTest()[pri:0, instance:testCases.TC05_AddToCart@41d426b5]" name="AddToCartTest" class="testCases.TC05_AddToCart"/>
+        <method signature="TC06_TermsAndConditions.TermsAndConditionsTest()[pri:0, instance:testCases.TC06_TermsAndConditions@f316aeb]" name="TermsAndConditionsTest" class="testCases.TC06_TermsAndConditions"/>
+        <method signature="TC07_CompletePurchase.CompletePurchaseTest()[pri:0, instance:testCases.TC07_CompletePurchase@331acdad]" name="CompletePurchaseTest" class="testCases.TC07_CompletePurchase"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="TC01_LaunchApp.LaunchAppTest()[pri:0, instance:testCases.TC01_LaunchApp@8dbfffb]" name="LaunchAppTest" class="testCases.TC01_LaunchApp"/>
+        <method signature="TC04_LetsShop.LetsShopTest()[pri:0, instance:testCases.TC04_LetsShop@6aa3a905]" name="LetsShopTest" class="testCases.TC04_LetsShop"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2026-02-10T16:30:10 EST" name="AndroidDevice1Test" finished-at="2026-02-10T16:35:35 EST" duration-ms="325038">
+      <class name="testCases.TC06_TermsAndConditions">
+        <test-method is-config="true" signature="configureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC06_TermsAndConditions@f316aeb]" started-at="2026-02-10T16:33:09 EST" name="configureAppium" finished-at="2026-02-10T16:33:20 EST" duration-ms="10967" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAppium -->
+        <test-method signature="TermsAndConditionsTest()[pri:0, instance:testCases.TC06_TermsAndConditions@f316aeb]" started-at="2026-02-10T16:33:20 EST" name="TermsAndConditionsTest" finished-at="2026-02-10T16:34:04 EST" duration-ms="43737" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TermsAndConditionsTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC06_TermsAndConditions@f316aeb]" started-at="2026-02-10T16:34:04 EST" name="tearDown" finished-at="2026-02-10T16:34:09 EST" duration-ms="4304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC06_TermsAndConditions -->
+      <class name="testCases.TC01_LaunchApp">
+        <test-method is-config="true" signature="configureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC01_LaunchApp@8dbfffb]" started-at="2026-02-10T16:32:50 EST" name="configureAppium" finished-at="2026-02-10T16:33:03 EST" duration-ms="13417" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAppium -->
+        <test-method signature="LaunchAppTest()[pri:0, instance:testCases.TC01_LaunchApp@8dbfffb]" started-at="2026-02-10T16:33:03 EST" name="LaunchAppTest" finished-at="2026-02-10T16:33:08 EST" duration-ms="4303" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchAppTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC01_LaunchApp@8dbfffb]" started-at="2026-02-10T16:33:08 EST" name="tearDown" finished-at="2026-02-10T16:33:09 EST" duration-ms="1755" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC01_LaunchApp -->
+      <class name="testCases.TC02_ShopSelectingUnitedStates">
+        <test-method is-config="true" signature="configureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC02_ShopSelectingUnitedStates@a22cb6a]" started-at="2026-02-10T16:34:33 EST" name="configureAppium" finished-at="2026-02-10T16:34:46 EST" duration-ms="13394" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAppium -->
+        <test-method signature="ShopSelectingUnitedStatesTest()[pri:0, instance:testCases.TC02_ShopSelectingUnitedStates@a22cb6a]" started-at="2026-02-10T16:34:46 EST" name="ShopSelectingUnitedStatesTest" finished-at="2026-02-10T16:35:32 EST" duration-ms="45305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ShopSelectingUnitedStatesTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC02_ShopSelectingUnitedStates@a22cb6a]" started-at="2026-02-10T16:35:32 EST" name="tearDown" finished-at="2026-02-10T16:35:35 EST" duration-ms="3528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC02_ShopSelectingUnitedStates -->
+      <class name="testCases.TC07_CompletePurchase">
+        <test-method is-config="true" signature="configureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC07_CompletePurchase@331acdad]" started-at="2026-02-10T16:30:34 EST" name="configureAppium" finished-at="2026-02-10T16:30:47 EST" duration-ms="12659" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAppium -->
+        <test-method signature="CompletePurchaseTest()[pri:0, instance:testCases.TC07_CompletePurchase@331acdad]" started-at="2026-02-10T16:30:47 EST" name="CompletePurchaseTest" finished-at="2026-02-10T16:31:54 EST" duration-ms="66571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CompletePurchaseTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC07_CompletePurchase@331acdad]" started-at="2026-02-10T16:31:54 EST" name="tearDown" finished-at="2026-02-10T16:31:57 EST" duration-ms="3109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC07_CompletePurchase -->
+      <class name="testCases.TC03_ValidateToastMessage">
+        <test-method is-config="true" signature="configureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC03_ValidateToastMessage@77258e59]" started-at="2026-02-10T16:30:10 EST" name="configureAppium" finished-at="2026-02-10T16:30:23 EST" duration-ms="12874" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAppium -->
+        <test-method signature="ValidateToastMessageTest()[pri:0, instance:testCases.TC03_ValidateToastMessage@77258e59]" started-at="2026-02-10T16:30:23 EST" name="ValidateToastMessageTest" finished-at="2026-02-10T16:30:32 EST" duration-ms="8413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateToastMessageTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC03_ValidateToastMessage@77258e59]" started-at="2026-02-10T16:30:32 EST" name="tearDown" finished-at="2026-02-10T16:30:34 EST" duration-ms="2490" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC03_ValidateToastMessage -->
+      <class name="testCases.TC04_LetsShop">
+        <test-method is-config="true" signature="configureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC04_LetsShop@6aa3a905]" started-at="2026-02-10T16:34:09 EST" name="configureAppium" finished-at="2026-02-10T16:34:20 EST" duration-ms="11380" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAppium -->
+        <test-method signature="LetsShopTest()[pri:0, instance:testCases.TC04_LetsShop@6aa3a905]" started-at="2026-02-10T16:34:20 EST" name="LetsShopTest" finished-at="2026-02-10T16:34:30 EST" duration-ms="10341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LetsShopTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC04_LetsShop@6aa3a905]" started-at="2026-02-10T16:34:30 EST" name="tearDown" finished-at="2026-02-10T16:34:33 EST" duration-ms="2686" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC04_LetsShop -->
+      <class name="testCases.TC05_AddToCart">
+        <test-method is-config="true" signature="configureAppium(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC05_AddToCart@41d426b5]" started-at="2026-02-10T16:31:57 EST" name="configureAppium" finished-at="2026-02-10T16:32:13 EST" duration-ms="16631" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emulator-5554]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8200]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureAppium -->
+        <test-method signature="AddToCartTest()[pri:0, instance:testCases.TC05_AddToCart@41d426b5]" started-at="2026-02-10T16:32:13 EST" name="AddToCartTest" finished-at="2026-02-10T16:32:48 EST" duration-ms="34875" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddToCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC05_AddToCart@41d426b5]" started-at="2026-02-10T16:32:48 EST" name="tearDown" finished-at="2026-02-10T16:32:50 EST" duration-ms="1820" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC05_AddToCart -->
+    </test> <!-- AndroidDevice1Test -->
+  </suite> <!-- Suite -->
+</testng-results>
